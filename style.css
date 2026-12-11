@@ -1,0 +1,5 @@
+:root{color-scheme:light dark}
+body{max-width:42rem;margin:0 auto;padding:2rem 1.25rem 4rem;font:16px/1.65 system-ui,sans-serif}
+h1{line-height:1.25}h2{margin-top:2rem;font-size:1.2rem}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;margin-bottom:2rem}
+.date{opacity:.7}
